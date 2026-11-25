@@ -1,0 +1,7 @@
+C:\Users\stud\Documents\21ИТ Хикматуллозода Наргис и Тишков Андрей\ConsoleBank\bin\Debug\ConsoleBank.exe.config
+C:\Users\stud\Documents\21ИТ Хикматуллозода Наргис и Тишков Андрей\ConsoleBank\bin\Debug\ConsoleBank.exe
+C:\Users\stud\Documents\21ИТ Хикматуллозода Наргис и Тишков Андрей\ConsoleBank\bin\Debug\ConsoleBank.pdb
+C:\Users\stud\Documents\21ИТ Хикматуллозода Наргис и Тишков Андрей\ConsoleBank\obj\Debug\ConsoleBank.csproj.AssemblyReference.cache
+C:\Users\stud\Documents\21ИТ Хикматуллозода Наргис и Тишков Андрей\ConsoleBank\obj\Debug\ConsoleBank.csproj.CoreCompileInputs.cache
+C:\Users\stud\Documents\21ИТ Хикматуллозода Наргис и Тишков Андрей\ConsoleBank\obj\Debug\ConsoleBank.exe
+C:\Users\stud\Documents\21ИТ Хикматуллозода Наргис и Тишков Андрей\ConsoleBank\obj\Debug\ConsoleBank.pdb
